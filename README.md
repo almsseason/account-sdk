@@ -14,6 +14,15 @@ Complete SDK for connecting to Base Account wallets and interacting with the Eth
 
 ---
 
+## Local configuration
+
+This repository includes an `example.env` file that can be used as a starting point for local development.
+
+1. Copy the file:
+   - `cp example.env .env`
+2. Fill in the required values.
+3. Run the examples or local development commands as described below.
+
 ## Base Pay - Quick Start
 
 **Base Pay allows you to accept USDC payments with just 3 lines of code.** No SDK instantiation or wallet connection required.
